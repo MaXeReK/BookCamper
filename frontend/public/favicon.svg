@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Kamper">
+  <!-- tło -->
+  <rect width="64" height="64" rx="14" fill="#059669"/>
+
+  <!-- droga -->
+  <line x1="7" y1="52" x2="57" y2="52" stroke="#047857" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- nadwozie kampera z alkową nad kabiną -->
+  <path d="M8 45
+           V22 Q8 18 12 18
+           H51 Q54 18 54 21
+           V27 H46
+           L57 35 V43 Q57 45 55 45
+           H8 Z"
+        fill="#FFFFFF" stroke="#1F2937" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- pas dekoracyjny -->
+  <rect x="8" y="33" width="36" height="4" fill="#FBBF03"/>
+
+  <!-- dach: wywietrznik / klima -->
+  <rect x="14" y="14" width="9" height="4.5" rx="1.2" fill="#E5E7EB" stroke="#1F2937" stroke-width="1.4"/>
+
+  <!-- okno boczne -->
+  <rect x="12" y="23" width="18" height="7" rx="1.5"
+        fill="#BAE6FD" stroke="#1F2937" stroke-width="1.5"/>
+
+  <!-- drzwi -->
+  <rect x="33" y="22.5" width="7.5" height="22.5" rx="1"
+        fill="none" stroke="#1F2937" stroke-width="1.5"/>
+  <circle cx="35" cy="34" r="0.9" fill="#1F2937"/>
+
+  <!-- okno alkowy -->
+  <rect x="47" y="20" width="6" height="4.5" rx="1"
+        fill="#BAE6FD" stroke="#1F2937" stroke-width="1.3"/>
+
+  <!-- szyba kabiny (pod alkową) -->
+  <path d="M47.5 28.5 H53 L56 33.5 H50 Z"
+        fill="#BAE6FD" stroke="#1F2937" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <!-- koła -->
+  <circle cx="18" cy="45" r="5.5" fill="#1F2937"/>
+  <circle cx="18" cy="45" r="2.2" fill="#FBBF03"/>
+  <circle cx="48" cy="45" r="5.5" fill="#1F2937"/>
+  <circle cx="48" cy="45" r="2.2" fill="#FBBF03"/>
+</svg>
